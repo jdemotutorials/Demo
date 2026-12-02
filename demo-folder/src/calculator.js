@@ -1,15 +1,38 @@
-// calculator.js
-// Functions and variables in this file are referenced by other files.
-// Test Comments: The functions and variables in this file are imported and used in other files, such as app.js and display.js. This allows for modular code organization and reusability of the functions across different parts of the application.
 
-export const TAX_RATE = 0.12;
+// Simple JavaScript Calculator
 
-export function calculateTotal(price, quantity) {
-    const subtotal = price * quantity;
-    const tax = subtotal * TAX_RATE;
-    return subtotal + tax;
+function add(a, b) {
+    return a + b;
 }
 
-export function calculateDiscount(total, discountRate) {
-    return total * discountRate;
+function subtract(a, b) {
+    return a - b;
 }
+
+function multiply(a, b) {
+    return a * b;
+}
+
+function divide(a, b) {
+    if (b === 0) {
+        return "Error: Cannot divide by zero.";
+    }
+    return a / b;
+}
+
+// Calculator inputs
+const num1 = 20;
+const num2 = 5;
+
+// Perform calculations
+console.log("===== SIMPLE CALCULATOR =====");
+console.log("First Number:", num1);
+console.log("Second Number:", num2);
+
+console.log("-----------------------------");
+console.log("Addition:", add(num1, num2));
+console.log("Subtraction:", subtract(num1, num2));
+console.log("Multiplication:", multiply(num1, num2));
+console.log("Division:", divide(num1, num2));
+console.log("-----------------------------");
+console.log("Calculator finished!");
